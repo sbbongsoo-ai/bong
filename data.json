@@ -89,7 +89,11 @@
               "k": "데일리 체크",
               "v": "물 1.5L · 걷기 30분 · 책 15분"
             }
-          ]
+          ],
+          "action": {
+            "label": "데일리 루틴 체크 열기 →",
+            "url": "pickle://mini-app?id=df2c021e-f9a1-4440-9820-291dd5d23d6e"
+          }
         }
       ]
     },
@@ -328,9 +332,39 @@
       "id": "system",
       "cat": "system",
       "emoji": "🔗",
-      "title": "연결 · 자동화",
-      "subtitle": "지금 켜져 있는 것",
+      "title": "미니앱 · 연결",
+      "subtitle": "바로 여는 앱과 자동화",
       "cards": [
+        {
+          "id": "us-stock",
+          "cat": "system",
+          "icon": "📈",
+          "tone": "mint",
+          "title": "미국주식 전략 분석",
+          "subtitle": "실시간 환율 · 손절/익절 계산",
+          "badge": {
+            "text": "미니앱",
+            "tone": "on"
+          },
+          "rows": [
+            {
+              "k": "전략",
+              "v": "매매전략 선정 · 매수 적정성"
+            },
+            {
+              "k": "계산",
+              "v": "달러/원화 손절·1·2차 익절가"
+            },
+            {
+              "k": "뉴스",
+              "v": "티커별 데일리 이슈 2줄"
+            }
+          ],
+          "action": {
+            "label": "미국주식 전략 앱 열기 →",
+            "url": "pickle://mini-app?id=2ceb2d9e-4c61-4068-83b2-cdbe8e489e45"
+          }
+        },
         {
           "id": "mail",
           "cat": "system",
